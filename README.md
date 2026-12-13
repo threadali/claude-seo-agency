@@ -1,6 +1,6 @@
 # SEO Agency Autopilot · Automate Your SEO Agency
 
-Automate your SEO agency with Claude skills for client intake, proposals, onboarding, delivery pipelines and client reporting.
+Automate your SEO agency with Claude skills and agents for client intake, proposals, onboarding, delivery pipelines and client reporting.
 
 Work in progress. Not ready to install yet.
 
