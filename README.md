@@ -28,13 +28,13 @@ Claude skills for SEO agencies, built for Claude Code. You get 19 skills and 8 a
 In Claude Code run
 
 ```
-/plugin marketplace add threadali/seo-agency-autopilot-claude-skills
+/plugin marketplace add threadali/claude-seo-agency
 /plugin install seo-agency-autopilot@seo-agency-autopilot
 ```
 
 Then just ask. "A new lead came in, get me ready to reply", "Write the SEO proposal for this client" or "Which of my clients are losing money". Claude picks the right skill by itself.
 
-Already use the [Rank Arrow marketplace](https://github.com/threadali/rankarrow-claude-skills)? Then one line is enough.
+Already use the [Rank Arrow marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
 
 ```
 /plugin install seo-agency-autopilot@rankarrow
@@ -43,10 +43,10 @@ Already use the [Rank Arrow marketplace](https://github.com/threadali/rankarrow-
 Prefer plain files? Copy the skills and agents into your Claude folder instead. This works in macOS, Linux and Git Bash on Windows.
 
 ```
-git clone https://github.com/threadali/seo-agency-autopilot-claude-skills
+git clone https://github.com/threadali/claude-seo-agency
 mkdir -p ~/.claude/skills ~/.claude/agents
-cp -r seo-agency-autopilot-claude-skills/skills/* ~/.claude/skills/
-cp seo-agency-autopilot-claude-skills/agents/*.md ~/.claude/agents/
+cp -r claude-seo-agency/skills/* ~/.claude/skills/
+cp claude-seo-agency/agents/*.md ~/.claude/agents/
 ```
 
 ## The 19 SEO agency skills
@@ -254,7 +254,7 @@ No. It writes the briefs, plans, boards and reports as plain text and tables tha
 
 ### Does it do the SEO work too?
 
-This set runs the agency side. For audits, keyword research, content briefs and technical SEO use [Page One · Claude SEO Skills](https://github.com/threadali/page-one-seo-claude-skills). For finding and winning new clients use [Pipeline Full · Claude Sales Skills](https://github.com/threadali/pipeline-full-sales-claude-skills). The sets are built to work together.
+This set runs the agency side. For audits, keyword research, content briefs and technical SEO use [Page One · Claude SEO Skills](https://github.com/threadali/claude-seo-skills). For finding and winning new clients use [Pipeline Full · Claude Sales Skills](https://github.com/threadali/claude-sales-skills). The sets are built to work together.
 
 ### Does it work outside Claude Code?
 
@@ -270,22 +270,22 @@ Each set does one kind of work. Install only what you need, or add the hub and p
 
 | Set | What it does for you |
 |---|---|
-| [Rank Arrow · Claude Skills](https://github.com/threadali/rankarrow-claude-skills) | The hub. One marketplace for every set, a skill finder, a marketing audit and a 90 day plan |
-| [Page One · Claude SEO Skills](https://github.com/threadali/page-one-seo-claude-skills) | Technical audits, keyword research, topical maps, content briefs, schema, local SEO and reporting |
-| [Answerable · Claude AEO Skills](https://github.com/threadali/answerable-aeo-claude-skills) | Answer engine optimization so ChatGPT, Perplexity and Google AI name your brand |
-| [Click Magnet · Claude Ads Skills](https://github.com/threadali/click-magnet-ads-claude-skills) | Google Ads and Meta Ads audits, campaign structure, ad copy and tracking |
-| [Converted · Claude CRO Skills](https://github.com/threadali/converted-cro-claude-skills) | Landing pages, A/B tests, forms and checkout fixes |
-| [Human Touch · Claude Copywriting Skills](https://github.com/threadali/human-touch-copywriting-claude-skills) | Brand voice, messaging and copy that does not read like AI |
-| [Inbox Ready · Claude Email Marketing Skills](https://github.com/threadali/inbox-ready-email-claude-skills) | Deliverability, lifecycle flows, newsletters and segmentation |
-| [Feed Worthy · Claude Social Media Skills](https://github.com/threadali/feed-worthy-social-claude-skills) | LinkedIn, X, Facebook and Reddit posts that sound human |
-| [Scroll Stopper · Claude Video Skills](https://github.com/threadali/scroll-stopper-video-claude-skills) | Short video scripts, storyboards, captions and YouTube SEO |
-| [Press Worthy · Claude Digital PR Skills](https://github.com/threadali/press-worthy-pr-claude-skills) | Story angles, journalist outreach and link earning campaigns |
-| [Measured · Claude Analytics Skills](https://github.com/threadali/measured-analytics-claude-skills) | GA4, tag setup, UTM rules, conversion tracking and dashboards |
-| [Pipeline Full · Claude Sales Skills](https://github.com/threadali/pipeline-full-sales-claude-skills) | Prospecting, outreach, discovery calls and proposals |
-| [Ship It · Claude Web Dev Skills](https://github.com/threadali/ship-it-webdev-claude-skills) | Planning, building, code review, testing, debugging and safe releases |
-| [Pixel Perfect · Claude Design Skills](https://github.com/threadali/pixel-perfect-design-claude-skills) | UI, UX, design systems, accessibility and diagrams |
-| [Fast Lane · Claude Web Performance Skills](https://github.com/threadali/fast-lane-performance-claude-skills) | Core Web Vitals, images, caching and page speed fixes |
-| [Locked Down · Claude Security Skills](https://github.com/threadali/locked-down-security-claude-skills) | Hardening, security headers, WordPress and app security |
+| [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills) | The hub. One marketplace for every set, a skill finder, a marketing audit and a 90 day plan |
+| [Page One · Claude SEO Skills](https://github.com/threadali/claude-seo-skills) | Technical audits, keyword research, topical maps, content briefs, schema, local SEO and reporting |
+| [Answerable · Claude AEO Skills](https://github.com/threadali/claude-aeo) | Answer engine optimization so ChatGPT, Perplexity and Google AI name your brand |
+| [Click Magnet · Claude Ads Skills](https://github.com/threadali/claude-ads-skills) | Google Ads and Meta Ads audits, campaign structure, ad copy and tracking |
+| [Converted · Claude CRO Skills](https://github.com/threadali/claude-cro) | Landing pages, A/B tests, forms and checkout fixes |
+| [Human Touch · Claude Copywriting Skills](https://github.com/threadali/claude-copywriting) | Brand voice, messaging and copy that does not read like AI |
+| [Inbox Ready · Claude Email Marketing Skills](https://github.com/threadali/claude-email-marketing) | Deliverability, lifecycle flows, newsletters and segmentation |
+| [Feed Worthy · Claude Social Media Skills](https://github.com/threadali/claude-social-media) | LinkedIn, X, Facebook and Reddit posts that sound human |
+| [Scroll Stopper · Claude Video Skills](https://github.com/threadali/claude-video-skills) | Short video scripts, storyboards, captions and YouTube SEO |
+| [Press Worthy · Claude Digital PR Skills](https://github.com/threadali/claude-digital-pr) | Story angles, journalist outreach and link earning campaigns |
+| [Measured · Claude Analytics Skills](https://github.com/threadali/claude-ga4-analytics) | GA4, tag setup, UTM rules, conversion tracking and dashboards |
+| [Pipeline Full · Claude Sales Skills](https://github.com/threadali/claude-sales-skills) | Prospecting, outreach, discovery calls and proposals |
+| [Ship It · Claude Web Dev Skills](https://github.com/threadali/claude-web-dev) | Planning, building, code review, testing, debugging and safe releases |
+| [Pixel Perfect · Claude Design Skills](https://github.com/threadali/claude-design-skills) | UI, UX, design systems, accessibility and diagrams |
+| [Fast Lane · Claude Web Performance Skills](https://github.com/threadali/claude-page-speed) | Core Web Vitals, images, caching and page speed fixes |
+| [Locked Down · Claude Security Skills](https://github.com/threadali/claude-website-security) | Hardening, security headers, WordPress and app security |
 
 ## Why I built this
 
