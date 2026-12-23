@@ -55,6 +55,34 @@ Pick only the ones the brief still needs.
 9. Is anything off limits, such as topics, claims or parts of the site?
 10. Why now?
 
+More questions for local businesses, online shops, business to business firms, groups with several locations, publishers and sites with a migration or a traffic drop in their history are in `references/intake-questions.md`.
+
+## A worked example
+The enquiry, from a made up dental group.
+
+```
+Hi, we are Brightside Dental, two clinics in Leeds. Our last SEO company did not do much.
+We want more new patient bookings from Google and want to start next month. What do you charge?
+```
+
+Part of the brief it becomes.
+
+| Part | Fact | Source |
+|---|---|---|
+| Business | Dental group with two clinics in Leeds | Stated |
+| Goal | More new patient bookings from Google. No numeric goal yet | Stated |
+| History | One past SEO company that "did not do much" | Stated |
+| Today | A booking form on each treatment page. Bookings a month not known | Seen, and not known |
+| Money | Budget not shared. They asked for the price first | Stated |
+| People | The writer is probably the practice manager | Guessed |
+| Timing | Start next month | Stated |
+
+The first three questions it sends.
+
+1. How many new patient bookings a month come through the website today, and what number by what date would you call a success?
+2. What did your last SEO company do each month, and can you share their reports?
+3. What is a new patient worth to a clinic in the first year?
+
 ## Rules that matter
 - A goal with no number is a wish. Ask until there is a number and a date, or write "no numeric goal yet" at the top of the brief.
 - No budget is an answer too. Record "budget not shared" and plan to offer a range in the proposal.

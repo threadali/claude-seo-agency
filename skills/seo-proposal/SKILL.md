@@ -27,6 +27,9 @@ A proposal is the client's own problem played back with proof, followed by a pla
 7. **Terms.** Payment schedule, minimum term, notice period, reporting rhythm and who owns the deliverables.
 8. **Next step.** One action and one date.
 
+## The template
+A fill in template for all eight sections, weak and strong findings side by side and the cover email are in `references/proposal-template.md`. Read it when you need the full layout. The rules below still decide what goes in.
+
 ## Rules that matter
 - Use their words. Quote the goal from the brief exactly.
 - Every claim about their site carries a source. A finding you cannot show is cut.
@@ -53,6 +56,24 @@ A proposal is the client's own problem played back with proof, followed by a pla
 | Day 17 | Close the loop | Say you assume the timing is wrong, leave the door open and set a date to check back |
 
 Every message adds something. "Just checking in" alone is not a follow up. Stop at once on a clear no and note the reason.
+
+## Work out the follow up dates
+The script turns the send date into the four follow up dates and moves any that land on a weekend. Run it from this skill's folder. Use `python3` where `python` is not found.
+
+```
+python scripts/followup_dates.py 2026-01-13
+```
+
+The output, as printed.
+
+```
+Proposal sent on 2026-01-13, Tuesday
+Day 2   2026-01-15 Thursday  Confirm it arrived. Send one line and one question that is easy to answer.
+Day 5   2026-01-19 Monday    Something useful. Share one new finding from their own data, with no pressure. Moved off the weekend.
+Day 10  2026-01-23 Friday    A smaller step. Offer a 15 minute walk through or a reduced scope.
+Day 17  2026-01-30 Friday    Close the loop. Say you assume the timing is wrong, leave the door open and set a date to check back.
+Stop at once on a clear no and note the reason.
+```
 
 ## Output format
 1. The proposal in the eight sections above, ready to paste into your own template.

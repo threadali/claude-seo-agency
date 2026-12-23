@@ -47,6 +47,28 @@ The cheapest time to lose a bad client is before the proposal. This check reads 
 
 Protections that fit a caution verdict are a deposit, payment in advance by month, a written scope with a change process, milestone billing, a short pilot before a retainer and an exit clause.
 
+## A worked example
+A real run, shortened. The enquiry came from a made up roofing company.
+
+```
+We have fired three SEO agencies in two years because none got us to number one. We need page one
+for roofing Denver in 30 days. We will pay only once we rank, and my nephew will keep the website
+login so tell him what to change. Also can you get us some five star reviews posted.
+```
+
+The table it produced.
+
+| Area | Level | Evidence, quoted from the email |
+|---|---|---|
+| Method | Serious | "get us some five star reviews posted" |
+| Expectations | Serious | "page one for roofing Denver in 30 days" |
+| Money | Serious | "We will pay only once we rank" |
+| History | Serious | "fired three SEO agencies in two years because none got us to number one" |
+| Decision and access | Serious | "my nephew will keep the website login" |
+| Scope, fit, legal and reputation | None | Local SEO for a roofer is a normal fit |
+
+Verdict. Stop, because the rule is two or more serious flags, this has five and one request is unlawful. The question it wrote was "If we doubled your leads from Google in six months but were not number one for roofing Denver, would that be a success?" The decline it drafted says the agency cannot guarantee a ranking, does not work on payment after ranking and cannot post reviews, and it leaves the door open if those points change.
+
 ## Rules that matter
 - Base every flag on something you can show. No evidence, no flag.
 - Keep these notes internal. Nothing here goes into a message to the prospect.

@@ -43,6 +43,9 @@ If nothing is waiting on the client, write "Nothing needed from you this week" s
 7. **List what you need from the client** with a date for each.
 8. **Write the summary last** and put it first.
 
+## A filled example
+A weekly update, a full monthly report and its cover email for a made up client are in `references/report-example.md`. Read it when you want to see how a miss and an unexplained drop are written.
+
 ## Rules that matter
 - Lead with the goal metric. Traffic, rankings and work done are context.
 - No surprises in a report. Bad news reaches the client by call or message before the report does.

@@ -39,6 +39,19 @@ Most client disputes are scope disputes. A scope that counts things, names who d
 | Changes | Requests in writing, answered with a swap or an add on price before work starts |
 | Term | Start date, minimum term, notice period and what is handed over at the end |
 
+## Vague lines and countable lines
+
+| Vague | Countable |
+|---|---|
+| Content creation | 4 articles a month of about 1,500 words, each with a brief approved first |
+| Technical SEO | 1 fix batch a month of up to 6 hours, each fix confirmed live with a before and after note |
+| Link building | 3 outreach campaigns a quarter, each with a prospect list the client approves. No number of links is promised |
+| Reporting | 1 report a month by the 5th working day, covering the goal number, work delivered and next month |
+| Ongoing optimisation | 10 existing pages reviewed and updated each month, listed in advance |
+| Support | Replies within one working day by email. One 30 minute call a month |
+
+A complete filled scope with a client summary and a change request log is in `references/scope-example.md`.
+
 ## When a request is outside the scope
 1. **Check the scope first.** Quote the line that covers it or say that none does.
 2. **Say yes to the need, not to free work.** Offer two ways. Swap it for something of the same size this month, or add it at a stated price.

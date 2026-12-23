@@ -59,6 +59,27 @@ Source. [file or thread], [length]. People. [name (client or agency, role)]
 
 Leave out a section the source has nothing for, except the unclear list. Write "Nothing unclear" when it is empty so the reader knows it was checked. Keep the note shorter than the source.
 
+## A worked example
+Four lines from a made up kickoff call.
+
+```
+00.14 Dana (client). OK, then 20 location pages over the year instead of some articles.
+00.22 Dana. Actually, let us do 10. Twenty is too many for us to approve.
+00.27 Sam (client). Maybe we could also do a monthly newsletter?
+00.33 Dana. Someone needs to fix the opening hours on the profiles this week.
+```
+
+What the note says about them.
+
+| Section | Entry |
+|---|---|
+| Decisions | 10 location pages across the year, Dana at 00.22, changed from 20 at 00.14 |
+| Proposals and offers | Monthly newsletter, proposed by Sam at 00.27, not agreed |
+| Actions | Fix the opening hours on the profiles, owner not stated, due "this week" with the calendar date added |
+| Unclear | Who fixes the opening hours. Dana said "someone". Ask Dana |
+
+The whole transcript and the finished note are in `references/example-notes.md`.
+
 ## Rules that matter
 - Logins, passwords and tokens spoken on a call are never copied. Write "access details shared on the call, store them in the password manager".
 - Do not tidy up what the client said about goals or complaints. Their words are the record.

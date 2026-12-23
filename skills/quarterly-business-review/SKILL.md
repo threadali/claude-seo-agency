@@ -40,6 +40,9 @@ Forty five minutes.
 | 5 | Decisions |
 | 5 | Open questions and next steps |
 
+## The outline and a filled table
+A page by page outline with the one message for each page, a filled results table, the questions to ask about the client's business and a table of when an expansion is fair to offer are in `references/qbr-outline.md`.
+
 ## Rules that matter
 - Start with their business, not your slides. Ask before you present.
 - A review that hides a miss loses the client later. Name it, own it and show the fix.

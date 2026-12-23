@@ -50,6 +50,35 @@ A signal you have no data for is marked not known. It does not count as green.
 
 An account inside 90 days of its renewal date moves up one level of attention whatever its score.
 
+## Score the list with the script
+Once each account has its five scores, the script applies the overall rule, orders the list and adds up the fee at risk. Save the scores as a CSV with the columns `client`, `fee`, `renewal_date`, `results`, `relationship`, `engagement`, `money` and `scope`. Each signal holds green, amber, red or unknown. Run the script from this skill's folder. Use `python3` where `python` is not found.
+
+```
+python scripts/health_score.py assets/sample-accounts.csv --today 2026-01-20
+```
+
+The output for the sample list, as printed.
+
+```
+Account health on 2026-01-20, ordered by risk then fee
+client                      fee  renewal  RREMS  health notes
+Kestrel Roofing           2,400     161d  GARRA  red    
+Northgate Dental          1,900      54d  AGAGG  amber  renewal inside 90 days
+Lumen Law                 3,500      39d  GGGGA  green  renewal inside 90 days
+Harbor Physio             2,800     253d  GGGGG  green  
+Brightside Dental         2,200     314d  G??GG  green  not known relationship, engagement
+Pine and Oak Furniture    1,500     none  A??GG  green  not known relationship, engagement
+RREMS is results, relationship, engagement, money, scope. G green, A amber, R red, ? not known.
+
+Accounts 6. Red 1, amber 1, green 4.
+Monthly fee at risk 4,300 of 14,300 (30%). Red 2,400, amber 1,900.
+Green on thin data, check these before trusting the score. Brightside Dental, Pine and Oak Furniture.
+Write a save plan for Kestrel Roofing, Northgate Dental.
+Next check for red accounts 2026-01-27. Next check for all accounts 2026-02-19.
+```
+
+The scores themselves are your judgement and need evidence. The script only does the rule and the sums.
+
 ## The save plan
 1. **Call, do not email.** The agency owner or the most senior person on the account calls within two working days.
 2. **Ask and listen first.** What has changed? What would make this worth it for you?
@@ -57,6 +86,19 @@ An account inside 90 days of its renewal date moves up one level of attention wh
 4. **Reset the plan** if the goal or the business changed. The `quarterly-business-review` skill does this.
 5. **Put it in writing** the same day with owners and dates.
 6. **Check again in 14 days.**
+
+## A worked example
+The save plan for Kestrel Roofing from the sample list. Engagement and money are red and the fee is 2,400 a month.
+
+| Part | What the plan says |
+|---|---|
+| Evidence | One invoice paid 24 days late and one still open at 36 days. The last two monthly calls were moved by the client. The contact asked in an email what the fee covers |
+| Likely cause | Not known yet. The questions about the fee point to value they cannot see, and the late payments may be cash flow. Ask before assuming |
+| Caller | The agency owner, by Thursday |
+| Questions | What has changed for the business since we started? Which result would make this clearly worth the fee? Is the invoice timing a problem we can fix with a different billing date? |
+| Ours to fix | Send the delivered against scope table for the last three months. Move the report to a ten minute call so the work is seen |
+| In writing | Recap the same day with owners and dates. No discount offered |
+| Next check | 14 days after the call, and every week until the account is amber |
 
 ## Rules that matter
 - Evidence for every score. "Feels off" goes in the notes as a question to check, not as a red.

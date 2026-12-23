@@ -42,6 +42,17 @@ An agency grows when work stops living in one person's head. A good procedure is
 | Usual mistakes | What goes wrong most and how to catch it |
 | Version | Who wrote it, the date and the next review date |
 
+## Weak steps and strong steps
+
+| Weak | Strong |
+|---|---|
+| Make sure the data is right | Compare total clicks in the report with the Search Console screen. Check. The two numbers match |
+| Pull the numbers and update the report | Two steps. Export clicks for the full month. Then paste them into the goal table |
+| Send to the client when ready | Send the report to the SEO lead. Check. The board shows internal check with today's date |
+| Use your judgement on big changes | When a number moved more than 10 percent, write the cause. If you cannot find one, ask the SEO lead |
+
+A complete filled procedure for the monthly client report, with the gaps its test found, is in `references/example-sop.md`.
+
 ## Rules that matter
 - One procedure, one outcome. If it produces two things, it is two procedures.
 - Write for the person who will follow it. A new hire needs the click path. A senior needs only the checks.

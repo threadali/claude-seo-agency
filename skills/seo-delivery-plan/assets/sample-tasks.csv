@@ -1,0 +1,16 @@
+task,client,owner,hours,due,status,sent_to_client
+Brief for article 1,Harbor Physio,Sara,1.5,2026-01-08,done,
+Brief approval article 1,Harbor Physio,Sara,0,2026-01-13,with client,2026-01-09
+Draft article 1,Harbor Physio,Omar,5,2026-01-21,to do,
+Draft article 2,Harbor Physio,Omar,5,2026-01-16,doing,
+Title tags for 14 service pages,Harbor Physio,Sara,6,2026-01-19,doing,
+Opening hours fix on two profiles,Harbor Physio,Sara,1,2026-01-22,with client,2026-01-15
+Redirect map for old blog,Northgate Dental,Sara,8,2026-01-23,doing,
+Location page drafts x3,Northgate Dental,Omar,12,2026-01-27,doing,
+Internal check location pages,Northgate Dental,Sara,3,2026-01-28,to do,
+Monthly report,Northgate Dental,Sara,3,2026-01-30,to do,
+Schema for service pages,Lumen Law,Sara,6,2026-01-22,doing,
+Case study page edit,Lumen Law,Omar,4,2026-01-20,doing,
+Practice area article,Lumen Law,Omar,6,2026-01-29,doing,
+Monthly report,Lumen Law,Sara,3,2026-01-30,to do,
+Speed fix handover to developer,Lumen Law,,2,2026-01-26,blocked,

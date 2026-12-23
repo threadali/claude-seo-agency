@@ -31,6 +31,60 @@ If a number is missing, the skill shows the sum with a blank and asks for it. It
 
 The loaded hourly cost of a person is their yearly pay plus their share of overheads, divided by the hours they really bill in a year. Most teams bill 60 to 70 percent of paid hours. Use your own figure.
 
+## Do the sum with the script
+When the hours and costs are in a table, let the script do the arithmetic so no number is rounded by eye. Save the deliverables as a CSV with the columns `deliverable`, `quantity`, `role`, `hours_each` and `hourly_cost`. Run the script from this skill's folder. Use `python3` where `python` is not found.
+
+```
+python scripts/price_retainer.py assets/sample-scope.csv --tools 120 --customer-value 900 --discount 20
+```
+
+The output for the sample scope, as printed.
+
+```
+Cost table
+deliverable                    qty  role             hours  per hour        cost
+Article                          4  writer            20.0     25.00      500.00
+Technical fix batch              1  seo lead           6.0     40.00      240.00
+Monthly report                   1  seo lead           3.0     40.00      120.00
+Client call and prep             1  seo lead           3.0     40.00      120.00
+
+Delivery hours                 32.0
+  seo lead                     12.0
+  writer                       20.0
+Delivery cost                    980.00
+Calls and management, 15%        147.00
+Tools and direct costs           120.00
+COST FLOOR                     1,247.00   never sell below this
+PRICE at 50% margin            2,494.00   cost floor divided by (1 minus 0.50)
+
+What other prices leave you
+       price       profit   margin
+    1,781.43       534.43      30%
+    2,078.33       831.33      40%
+    2,494.00     1,247.00      50%
+    3,117.50     1,870.50      60%
+
+Value check. One new customer is worth 900.00 to the client.
+The fee is paid back by 2.8 new customers a month. Ask whether that lift is believable for this site.
+
+Discount check. 20% off the price is 1,995.20.
+Your margin falls from 50% to 38%. Profit falls from 1,247.00 to 748.20.
+To keep the margin at that price, cut the scope until the cost floor is 997.60.
+```
+
+The script stops with a plain message when a column is missing or a number cannot be read. It never fills a gap with a guess.
+
+## A worked example
+The same sample turned into three packages. Each package was run through the script, so the margin is 50 percent in all three and only the scope changes.
+
+| Package | Scope each month | Cost floor | Price | Customers that pay it back |
+|---|---|---|---|---|
+| Starter | 2 articles, 1 fix batch, report, call | 959.50 | 1,919 | 2.1 |
+| Recommended | 4 articles, 1 fix batch, report, call | 1,247.00 | 2,494 | 2.8 |
+| Full | 6 articles, 2 fix batches, report, call | 1,810.50 | 3,621 | 4.0 |
+
+The client asked for 20 percent off the recommended package. The answer is the starter package at 1,919, which is 23 percent lower and keeps the margin. The other trades are a twelve month term or three months paid in advance for a smaller reduction that you choose. The walk away number is 1,247.
+
 ## Pricing models
 
 | Model | Fits when | Watch for |

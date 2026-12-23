@@ -41,6 +41,8 @@ How you end an engagement decides whether the client refers you, comes back or w
 | Risks | Anything that will break or expire, such as a redirect, a tag or a renewal |
 | Contacts | Who to ask about what for the next 30 days |
 
+A fill in handover pack, the reply to a cancellation notice and the order of work for the last weeks are in `references/handover-pack.md`.
+
 ## Closing access
 
 | Step | Rule |
