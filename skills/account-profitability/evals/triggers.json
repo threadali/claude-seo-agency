@@ -1,0 +1,24 @@
+{
+  "skill_name": "account-profitability",
+  "should_trigger": [
+    "which clients are losing money",
+    "agency profitability by client",
+    "what is the utilization rate of my team",
+    "are we over servicing this account",
+    "is there room to take on another client"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "how much should I charge for SEO",
+      "belongs_to": "seo-pricing"
+    },
+    {
+      "phrase": "which clients are at risk of leaving",
+      "belongs_to": "account-health-check"
+    },
+    {
+      "phrase": "why does client work keep slipping",
+      "belongs_to": "seo-delivery-plan"
+    }
+  ]
+}

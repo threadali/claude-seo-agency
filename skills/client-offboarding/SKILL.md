@@ -16,6 +16,7 @@ How you end an engagement decides whether the client refers you, comes back or w
 - The task board with work in progress. The `seo-delivery-plan` skill keeps it.
 - The access list from onboarding. The `client-onboarding` skill records it.
 - The reason for leaving, if the client gave one.
+- Any unpaid invoice. The `invoice-chase` skill handles it, apart from the handover.
 
 ## The method
 1. **Confirm the facts in five lines.** Who gave notice, on what date, the last day of service, what is still owed by each side and who the work is handed to.

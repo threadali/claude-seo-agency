@@ -1,6 +1,6 @@
 ---
 name: account-health-check
-description: Score the health of each client account as green, amber or red from results, relationship, engagement, money and scope signals, name the accounts at risk of leaving and write a save plan for each. Use when asked for a client health score, which clients are at risk, how to reduce client churn at an agency, client retention, the client has gone quiet, the client is unhappy, an account review across all clients, or how to save a client who wants to cancel.
+description: Score the health of each client account as green, amber or red from results, relationship, engagement, money and scope signals, name the accounts at risk of leaving and write a save plan for each. Use when asked for a client health score, which clients are at risk, how to reduce client churn at an agency, client retention, the client has gone quiet, the client is unhappy, a churn risk review of every account, or how to save a client who wants to cancel.
 metadata:
   version: 1.0.0
 ---
@@ -15,7 +15,7 @@ Clients rarely leave without warning. The signs show up weeks ahead in how they 
 For each client, as much of this as you have.
 - The last two or three reports and the goal. The `client-report` skill writes the reports.
 - Recent call notes and messages.
-- Invoice dates and payment dates.
+- Invoice dates and payment dates. The `invoice-chase` skill lists them with a payment record for each client.
 - The scope and the change request log.
 - The contract end or renewal date.
 

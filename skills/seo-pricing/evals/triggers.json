@@ -1,0 +1,24 @@
+{
+  "skill_name": "seo-pricing",
+  "should_trigger": [
+    "how much should I charge for SEO",
+    "price this SEO retainer",
+    "what is my cost floor for this scope",
+    "build three SEO packages with prices",
+    "hourly or retainer pricing for SEO services"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "how do I raise prices on existing clients",
+      "belongs_to": "retainer-renewal"
+    },
+    {
+      "phrase": "which clients are losing money",
+      "belongs_to": "account-profitability"
+    },
+    {
+      "phrase": "write the SEO proposal for this client",
+      "belongs_to": "seo-proposal"
+    }
+  ]
+}

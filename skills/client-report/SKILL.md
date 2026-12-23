@@ -48,7 +48,7 @@ A weekly update, a full monthly report and its cover email for a made up client 
 
 ## Rules that matter
 - Lead with the goal metric. Traffic, rankings and work done are context.
-- No surprises in a report. Bad news reaches the client by call or message before the report does.
+- No surprises in a report. Bad news reaches the client by call or message before the report does. The `difficult-client-message` skill writes that message.
 - Own the setbacks. What happened, why, and what you are doing about it.
 - Brand traffic is not SEO growth you can claim. Keep it out of non brand results.
 - Show percent and absolute change together. A 200 percent rise from 2 to 6 is still 4.

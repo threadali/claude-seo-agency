@@ -1,0 +1,24 @@
+{
+  "skill_name": "seo-proposal",
+  "should_trigger": [
+    "write an SEO proposal for this client",
+    "SEO proposal template",
+    "the proposal has gone quiet, what do I send",
+    "they asked for a discount on the proposal",
+    "quote this SEO project with three options"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the renewal proposal for a client whose contract is about to end",
+      "belongs_to": "retainer-renewal"
+    },
+    {
+      "phrase": "write the scope of work for the option they chose",
+      "belongs_to": "scope-of-work"
+    },
+    {
+      "phrase": "the client has not paid the invoice",
+      "belongs_to": "invoice-chase"
+    }
+  ]
+}

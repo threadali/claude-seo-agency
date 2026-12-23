@@ -1,0 +1,24 @@
+{
+  "skill_name": "client-onboarding",
+  "should_trigger": [
+    "we just signed a new SEO client, what do I do first",
+    "SEO client onboarding checklist",
+    "write a welcome email for a new client",
+    "kickoff meeting agenda",
+    "what access should I request from a new SEO client"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "the client cancelled, how do I hand over",
+      "belongs_to": "client-offboarding"
+    },
+    {
+      "phrase": "a new enquiry came in, what should I ask",
+      "belongs_to": "client-intake"
+    },
+    {
+      "phrase": "summarise this kickoff call transcript",
+      "belongs_to": "client-call-notes"
+    }
+  ]
+}

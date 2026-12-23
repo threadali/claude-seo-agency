@@ -1,0 +1,21 @@
+{
+  "skill_name": "weekly-account-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build this week's account review for my team meeting on Tuesday 20 January 2026. Harbor Physio: article 1 draft due Wednesday, article 2 draft is 4 days late (Omar), a brief has been waiting on the client for 7 working days. Northgate Dental: health amber, renewal in 54 days, one invoice 5 days late. Kestrel Roofing: health red, one invoice 36 days late. Lumen Law: a speed fix task is blocked and has no owner. Pine and Oak Furniture: nothing due, nothing late.",
+      "expected_output": "A one page table with one row per client and columns for due this week, late or blocked, waiting on client, health, money and decision needed, exceptions ordered first, a 30 minute agenda, decisions as questions with a recommendation, and an actions table with owner and date.",
+      "assertions": [
+        "Produces one table with a row for each of the five clients",
+        "Has columns or fields for work due, late or blocked work, waiting on client, health and money",
+        "Treats Pine and Oak Furniture as clear or handles it in a single line",
+        "Puts Kestrel Roofing and the other exceptions ahead of the clear account",
+        "Gives a timed agenda of about 30 minutes",
+        "Lists decisions needed as questions, with a recommended answer for at least one",
+        "Gives actions with one named owner and a date each, or an actions table ready to fill",
+        "Does not invent data for columns that were not given and marks them as not known"
+      ],
+      "files": []
+    }
+  ]
+}

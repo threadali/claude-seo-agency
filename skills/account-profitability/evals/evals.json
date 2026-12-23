@@ -1,0 +1,20 @@
+{
+  "skill_name": "account-profitability",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Which of my clients are actually making me money? Last month: Client A pays 2,400 and I priced it on 30 hours, the team logged 55 hours (31 at a cost of 40 an hour, 24 at 25 an hour), direct costs 120. Client B pays 1,900, priced on 24 hours, logged 23 hours (11 at 40, 12 at 25), direct costs 90. My target margin is 50 percent.",
+      "expected_output": "A table by account with hours sold, hours spent, cost, profit, margin and effective hourly rate, Client A near 18 percent margin and about 44 an hour, Client B near 56 percent, the cause to check for Client A and a fix that goes through scope or price.",
+      "assertions": [
+        "Shows the cost for each client from hours times hourly cost plus direct costs",
+        "Arrives at a margin near 18 percent for Client A and near 56 percent for Client B",
+        "Shows hours spent against hours sold and flags Client A as heavily over serviced",
+        "Gives an effective hourly rate or fee per hour spent for each client",
+        "Names a likely cause to check, such as scope creep or unpriced extras, instead of only stating the number",
+        "Proposes a fix through the scope, a change process or a new price, and leaves the decision to the agency owner",
+        "Does not invent numbers that were not given and marks missing data as not known or not checked"
+      ],
+      "files": []
+    }
+  ]
+}

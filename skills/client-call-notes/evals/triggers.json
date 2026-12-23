@@ -1,0 +1,24 @@
+{
+  "skill_name": "client-call-notes",
+  "should_trigger": [
+    "turn this call transcript into notes",
+    "action items from this meeting",
+    "what did the client agree to on the call",
+    "write a recap email from this transcript",
+    "minutes of the client meeting"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "weekly team meeting agenda",
+      "belongs_to": "weekly-account-review"
+    },
+    {
+      "phrase": "kickoff meeting agenda for a new client",
+      "belongs_to": "client-onboarding"
+    },
+    {
+      "phrase": "prepare the quarterly business review",
+      "belongs_to": "quarterly-business-review"
+    }
+  ]
+}

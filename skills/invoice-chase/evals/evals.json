@@ -1,0 +1,21 @@
+{
+  "skill_name": "invoice-chase",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Today is 20 January 2026. Kestrel Roofing has not paid invoice INV-1043 for 2,400 that was due on 15 December 2025, and their previous invoice was paid 24 days late. Our contract says payment within 14 days and that we may pause work after 21 days overdue with written notice. What do I do and what do I send?",
+      "expected_output": "The case restated, 36 days overdue worked out, the step this puts the invoice at, a check of the agency's own side, a call by the agency owner, a draft message naming invoice number, amount, due date and days late, a pause notice that follows the contract, and a note for account health.",
+      "assertions": [
+        "Works out that the invoice is 36 days overdue",
+        "Says the agency owner should call, not only send another email",
+        "Drafts a message that names the invoice number, the amount and the due date",
+        "Asks for a specific payment date",
+        "Treats pausing work as allowed only because the contract says so and requires written notice with a date",
+        "Does not threaten, does not hold back the client's accounts or data and does not give legal advice as fact",
+        "Notes that repeated late payment is a warning sign for the account or its health score",
+        "Says the messages are drafts for a person to send"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "weekly-account-review",
+  "should_trigger": [
+    "weekly team meeting agenda",
+    "what needs attention across my clients this week",
+    "agency standup agenda",
+    "Monday planning meeting for the agency",
+    "weekly client status review"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "weekly client update email",
+      "belongs_to": "client-report"
+    },
+    {
+      "phrase": "client health score for all my accounts",
+      "belongs_to": "account-health-check"
+    },
+    {
+      "phrase": "action items from this meeting",
+      "belongs_to": "client-call-notes"
+    }
+  ]
+}

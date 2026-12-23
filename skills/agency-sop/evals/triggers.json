@@ -1,0 +1,24 @@
+{
+  "skill_name": "agency-sop",
+  "should_trigger": [
+    "write an SOP for monthly reporting",
+    "document this process so a virtual assistant can follow it",
+    "standard operating procedure template",
+    "turn these rough notes into a checklist for the team",
+    "how do I delegate this task to a junior"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the monthly SEO report for this client",
+      "belongs_to": "client-report"
+    },
+    {
+      "phrase": "plan this month's SEO work",
+      "belongs_to": "seo-delivery-plan"
+    },
+    {
+      "phrase": "write a job description for an SEO specialist",
+      "belongs_to": "none"
+    }
+  ]
+}

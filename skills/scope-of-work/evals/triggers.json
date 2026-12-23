@@ -1,0 +1,24 @@
+{
+  "skill_name": "scope-of-work",
+  "should_trigger": [
+    "write an SEO scope of work",
+    "the client keeps asking for extras",
+    "is this request in scope",
+    "SOW template for an SEO retainer",
+    "how do I stop scope creep"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "plan this month's tasks for the team",
+      "belongs_to": "seo-delivery-plan"
+    },
+    {
+      "phrase": "write a standard operating procedure for publishing articles",
+      "belongs_to": "agency-sop"
+    },
+    {
+      "phrase": "are we over servicing this account",
+      "belongs_to": "account-profitability"
+    }
+  ]
+}

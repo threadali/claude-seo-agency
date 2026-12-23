@@ -1,0 +1,24 @@
+{
+  "skill_name": "client-fit-check",
+  "should_trigger": [
+    "should we take this client",
+    "are there red flags in this enquiry",
+    "this prospect wants to pay on results only, is that a bad sign",
+    "is this client a good fit for our agency",
+    "they want guaranteed page one rankings in 30 days"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "which of my current clients are at risk of leaving",
+      "belongs_to": "account-health-check"
+    },
+    {
+      "phrase": "the client cancelled, how do I close the account",
+      "belongs_to": "client-offboarding"
+    },
+    {
+      "phrase": "what questions should I ask on the discovery call",
+      "belongs_to": "client-intake"
+    }
+  ]
+}

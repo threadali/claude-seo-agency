@@ -1,6 +1,6 @@
 ---
 name: agency-sop
-description: Write a standard operating procedure for a repeatable agency task so anyone on the team gets the same result, with a trigger, an owner, inputs, numbered steps that each have a check, a done test and the usual mistakes. Use when asked for an SOP, an SEO SOP template, a standard operating procedure, to document this process, a checklist for the team, a process a junior or a virtual assistant can follow, how to delegate this task, or to turn a recording or rough notes into a process.
+description: Write a standard operating procedure for a repeatable agency task so anyone on the team gets the same result, with a trigger, an owner, inputs, numbered steps that each have a check, a done test and the usual mistakes. Use when asked for an SOP, to write an SOP for monthly reporting, onboarding or publishing, an SEO SOP template, a standard operating procedure, to document this process, a checklist for the team, a process a junior or a virtual assistant can follow, how to delegate this task, or to turn a recording or rough notes into a process.
 metadata:
   version: 1.0.0
 ---

@@ -1,0 +1,21 @@
+{
+  "skill_name": "difficult-client-message",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I need to tell my client Dana that their non brand clicks from search fell from 1,480 to 1,120 in the three weeks since 3 May. We found the cause: a theme update on 2 May removed the title tags on 14 service pages and we had no check for that. We are putting them back today. Write what I send her.",
+      "expected_output": "A recommendation on channel and timing, a short message with the numbers and source, the cause, a plain sentence owning the missing check, what happens next with dates and owners, what is needed from the client, no promised recovery date, plus an internal note and facts to verify before sending.",
+      "assertions": [
+        "States the fall with both numbers, 1,480 and 1,120, or the percentage of about 24 percent",
+        "Names the cause, the theme update that removed title tags on 14 service pages",
+        "Owns the agency's part in plain words, that there was no check in place",
+        "Says what happens next with at least one date or time",
+        "Does not promise that rankings or clicks will recover by a certain date",
+        "Does not blame the client or their developer",
+        "Recommends sending it the same day or offers a call",
+        "Says the message is a draft for a person to review and send"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "invoice-chase",
+  "should_trigger": [
+    "the client has not paid the invoice",
+    "write a payment reminder email",
+    "overdue invoice email",
+    "which invoices are overdue",
+    "can I pause work for non payment"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "the proposal has gone quiet, what do I send",
+      "belongs_to": "seo-proposal"
+    },
+    {
+      "phrase": "how do I raise prices on existing clients",
+      "belongs_to": "retainer-renewal"
+    },
+    {
+      "phrase": "set up recurring billing in my accounting software",
+      "belongs_to": "none"
+    }
+  ]
+}

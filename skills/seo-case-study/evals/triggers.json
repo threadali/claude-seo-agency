@@ -1,0 +1,24 @@
+{
+  "skill_name": "seo-case-study",
+  "should_trigger": [
+    "write a case study from this client's results",
+    "SEO case study template",
+    "how do I ask a client for a testimonial",
+    "testimonial request email",
+    "ask a happy client for a referral"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the monthly SEO report for this client",
+      "belongs_to": "client-report"
+    },
+    {
+      "phrase": "write an SEO proposal for this client",
+      "belongs_to": "seo-proposal"
+    },
+    {
+      "phrase": "reply to a bad review on my client's business profile",
+      "belongs_to": "none"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "difficult-client-message",
+  "should_trigger": [
+    "how do I tell a client that rankings dropped",
+    "reply to this angry client email",
+    "we missed a deadline, what do I say to the client",
+    "how do I apologise to a client for our mistake",
+    "how do I turn down a client request politely"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "the client keeps asking for extras",
+      "belongs_to": "scope-of-work"
+    },
+    {
+      "phrase": "the client has not paid the invoice",
+      "belongs_to": "invoice-chase"
+    },
+    {
+      "phrase": "the client cancelled, what now",
+      "belongs_to": "client-offboarding"
+    }
+  ]
+}

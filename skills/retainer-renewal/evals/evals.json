@@ -1,0 +1,21 @@
+{
+  "skill_name": "retainer-renewal",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Harbor Physio's twelve month SEO retainer ends on 31 January 2027. They pay 2,494 a month. Online bookings from search went from 35 to 58 a month against a goal of 60. They opened a fourth clinic, so the work grows from 32 to 38 hours a month and my cost floor becomes 1,553. I want to renew at a higher price. Prepare the renewal.",
+      "expected_output": "A dated timeline counted back from the renewal date, a recap that states the goal was missed by two, a next term goal, a new price near 3,106 at a 50 percent margin with a one sentence reason, three options including one at the old price with a smaller scope, a letter or cover email and replies to pushback.",
+      "assertions": [
+        "Gives calendar dates counted back from 31 January 2027 for the internal check, the conversation and the proposal",
+        "States the result as 58 against a goal of 60 and does not hide the miss",
+        "Derives or states a new price near 3,106 from the 1,553 cost floor and a stated margin, or shows the sum",
+        "Gives the reason for the price change in one plain sentence tied to the fourth clinic",
+        "Offers an option that keeps the old price with a smaller scope instead of a discount",
+        "Presents three options and marks one as recommended",
+        "Does not promise rankings, traffic or a number of bookings for the next term",
+        "Says the agency owner approves the price and sends the proposal"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "retainer-renewal",
+  "should_trigger": [
+    "write a renewal proposal",
+    "how do I raise prices on existing clients",
+    "price increase letter for a client",
+    "the client's retainer is up for renewal next month",
+    "the client wants a lower price at renewal"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "how much should I charge for SEO",
+      "belongs_to": "seo-pricing"
+    },
+    {
+      "phrase": "prepare the quarterly business review",
+      "belongs_to": "quarterly-business-review"
+    },
+    {
+      "phrase": "the client cancelled, what now",
+      "belongs_to": "client-offboarding"
+    }
+  ]
+}

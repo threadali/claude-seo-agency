@@ -1,0 +1,24 @@
+{
+  "skill_name": "client-offboarding",
+  "should_trigger": [
+    "the client cancelled, what now",
+    "client offboarding checklist",
+    "handover document for the next agency",
+    "how do I fire a client",
+    "exit interview questions for a client who is leaving"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "how do I reduce client churn",
+      "belongs_to": "account-health-check"
+    },
+    {
+      "phrase": "onboarding checklist for a new client",
+      "belongs_to": "client-onboarding"
+    },
+    {
+      "phrase": "renew the retainer that is about to end",
+      "belongs_to": "retainer-renewal"
+    }
+  ]
+}

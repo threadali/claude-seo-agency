@@ -1,6 +1,6 @@
 ---
 name: seo-pricing
-description: Price an SEO retainer or project so it covers your costs, leaves a margin and still makes sense for the client, with a cost floor, a value check and three packages. Use when asked how much to charge for SEO, how to price SEO services, SEO retainer pricing, SEO packages, an SEO pricing model, hourly or retainer or project pricing, whether a client account is profitable, or when a client asks for a discount and you need your floor first.
+description: Price an SEO retainer or project so it covers your costs, leaves a margin and still makes sense for the client, with a cost floor, a value check and three packages. Use when asked how much to charge for SEO, how to price SEO services, SEO retainer pricing, SEO packages, an SEO pricing model, hourly or retainer or project pricing, the cost floor of a scope, or when a client asks for a discount and you need your floor first.
 metadata:
   version: 1.0.0
 ---
@@ -101,6 +101,7 @@ The client asked for 20 percent off the recommended package. The answer is the s
 - Show the client deliverables and outcomes, not your hours.
 - Keep pass through costs, such as paid tools bought for them or ad spend, as separate lines.
 - Write the walk away number down before the call and do not change it during the call.
+- A price is checked again once real hours exist. The `account-profitability` skill sets the fee against the time spent.
 - Use the currency the user works in. Do not convert unless asked.
 
 ## Output format

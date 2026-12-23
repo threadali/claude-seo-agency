@@ -1,0 +1,24 @@
+{
+  "skill_name": "quarterly-business-review",
+  "should_trigger": [
+    "prepare a QBR for my biggest client",
+    "quarterly business review agenda",
+    "quarterly SEO review deck outline",
+    "we have a quarterly review meeting with a client next week",
+    "what to present in a client strategy review"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the renewal proposal with a new price",
+      "belongs_to": "retainer-renewal"
+    },
+    {
+      "phrase": "monthly SEO report for a client",
+      "belongs_to": "client-report"
+    },
+    {
+      "phrase": "weekly team meeting agenda",
+      "belongs_to": "weekly-account-review"
+    }
+  ]
+}

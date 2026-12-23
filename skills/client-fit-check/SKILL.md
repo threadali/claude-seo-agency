@@ -1,6 +1,6 @@
 ---
 name: client-fit-check
-description: Screen an SEO prospect or a new client request for warning signs before you quote or sign, and get a go, caution or stop verdict with the evidence and the one question that lowers the risk most. Use when asked is this client a good fit, should we take this client, are there red flags in this brief, how to spot a bad client, they want guaranteed rankings, they want to pay on results only, or before sending a proposal or signing a contract.
+description: Screen an SEO prospect or a new client request for warning signs before you quote or sign, and get a go, caution or stop verdict with the evidence and the one question that lowers the risk most. Use when asked is this client a good fit, should we take this client, are there red flags in this brief, how to spot a bad client, they want guaranteed rankings or page one in 30 days, they want to pay on results only, or before sending a proposal or signing a contract.
 metadata:
   version: 1.0.0
 ---

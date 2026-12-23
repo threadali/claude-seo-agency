@@ -1,6 +1,6 @@
 ---
 name: quarterly-business-review
-description: Prepare a quarterly business review for an SEO client with results against the goal, what worked and what did not, the plan for the next quarter, the decisions you need and honest renewal or expansion options. Use when asked for a QBR, a quarterly business review, a QBR template or agenda, a quarterly SEO review, a client review meeting, a renewal conversation, a strategy review deck, or how to upsell an existing client without it feeling like a pitch.
+description: Prepare a quarterly business review for an SEO client with results against the goal, what worked and what did not, the plan for the next quarter, the decisions you need and honest renewal or expansion options. Use when asked for a QBR, a quarterly business review, a QBR template or agenda, a quarterly SEO review, a client review meeting, a strategy review deck, or how to offer more work to an existing client without it feeling like a pitch.
 metadata:
   version: 1.0.0
 ---
@@ -50,7 +50,7 @@ A page by page outline with the one message for each page, a filled results tabl
 - If the honest advice is to reduce or pause part of the work, say so. Clients stay with agencies that tell them the truth.
 - No new promises of rankings or traffic. Plans, expected effects labelled as estimates, and dates.
 - Twelve slides or pages at most. Detail goes in an appendix.
-- The renewal date is on the first page if it falls in the next quarter. Do not let it arrive unspoken.
+- The renewal date is on the first page if it falls in the next quarter. Do not let it arrive unspoken. The `retainer-renewal` skill writes the renewal proposal.
 - Every option in this document is a suggestion. The agency owner decides what is offered and the client decides what is bought.
 
 ## Output format

@@ -1,0 +1,21 @@
+{
+  "skill_name": "seo-case-study",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a case study for our client Harbor Physio. Online bookings from search went from 35 a month in January to 58 a month in December (source: their booking system). Non brand clicks went from 1,020 to 2,340 a month (Search Console). They opened a fourth clinic in October. They have not yet agreed to be named. Also write what I should send them.",
+      "expected_output": "A result check, a permission request with naming options, a testimonial request with a few easy questions, a case study draft with a results table that has sources, the fourth clinic named as context, anonymous or pending wording until permission arrives, and a referral ask kept separate.",
+      "assertions": [
+        "Asks for permission before publishing and offers options such as named, percentages only or anonymous",
+        "Does not present the client as having agreed, and keeps the draft anonymous or clearly marked as awaiting approval",
+        "Shows the results in a table with before, after and the source of each number",
+        "Shows both absolute and percent change, such as plus 23 and about 66 percent for bookings",
+        "Mentions the fourth clinic opening as something else that affected the numbers",
+        "Drafts a testimonial request built on a few questions the client can answer",
+        "Does not invent a quote from the client",
+        "Includes a line that results differ by client or otherwise avoids presenting the result as a promise"
+      ],
+      "files": []
+    }
+  ]
+}

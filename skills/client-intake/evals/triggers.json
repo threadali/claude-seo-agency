@@ -1,0 +1,24 @@
+{
+  "skill_name": "client-intake",
+  "should_trigger": [
+    "a new lead came in through the contact form, what should I ask them",
+    "give me an SEO client intake form",
+    "prepare me for a discovery call with a dental clinic",
+    "SEO client questionnaire for a new enquiry",
+    "what do I need to know before I quote this prospect"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "should we take this client, they want guaranteed rankings",
+      "belongs_to": "client-fit-check"
+    },
+    {
+      "phrase": "write notes from this discovery call transcript",
+      "belongs_to": "client-call-notes"
+    },
+    {
+      "phrase": "what access should I request from a client who just signed",
+      "belongs_to": "client-onboarding"
+    }
+  ]
+}

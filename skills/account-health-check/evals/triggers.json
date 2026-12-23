@@ -1,0 +1,24 @@
+{
+  "skill_name": "account-health-check",
+  "should_trigger": [
+    "which clients are at risk of leaving",
+    "client health score for all my accounts",
+    "my client has gone quiet, should I worry",
+    "how do I reduce client churn",
+    "write a save plan for a client who wants to cancel"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "which clients are losing money",
+      "belongs_to": "account-profitability"
+    },
+    {
+      "phrase": "the client cancelled, write the handover",
+      "belongs_to": "client-offboarding"
+    },
+    {
+      "phrase": "which invoices are overdue",
+      "belongs_to": "invoice-chase"
+    }
+  ]
+}

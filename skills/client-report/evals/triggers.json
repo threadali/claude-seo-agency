@@ -1,0 +1,24 @@
+{
+  "skill_name": "client-report",
+  "should_trigger": [
+    "write the monthly SEO report for this client",
+    "weekly client update email",
+    "SEO report template for clients",
+    "white label SEO report",
+    "cover email for this month's report"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "prepare the quarterly business review",
+      "belongs_to": "quarterly-business-review"
+    },
+    {
+      "phrase": "how do I tell a client that rankings dropped",
+      "belongs_to": "difficult-client-message"
+    },
+    {
+      "phrase": "write a case study from this client's results",
+      "belongs_to": "seo-case-study"
+    }
+  ]
+}
