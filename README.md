@@ -110,7 +110,7 @@ flowchart LR
 
 ### What is inside each skill
 
-Each skill is one folder with a `SKILL.md` that holds the method, the rules and the output format. Most have a worked example. Nine carry a reference file with a template or a filled example, such as a proposal template, a filled scope of work, a filled monthly report and a handover pack. Seven carry a small Python script for the sums and the dates, with a sample CSV to try it on.
+Each skill is one folder with a `SKILL.md` that holds the method, the rules and the output format. Most have a worked example. Nine carry a reference file with a template or a filled example, such as a proposal template, a filled scope of work, a filled monthly report and a handover pack. Seven carry a small Python script for the sums and the dates. The five that read a CSV come with a sample to try them on.
 
 | Script | What it works out |
 |---|---|
@@ -122,7 +122,7 @@ Each skill is one folder with a `SKILL.md` that holds the method, the rules and 
 | `followup_dates.py` | The four follow up dates after a proposal is sent |
 | `onboarding_dates.py` | A dated timeline for a new client's first 90 days |
 
-The scripts use the Python standard library only. They read a CSV you give them and print a report. They change no files and call no outside service.
+The scripts use the Python standard library only. They read the CSV or the dates you give them and print a report. They change no files and call no outside service.
 
 ## The SEO agency agent team
 
