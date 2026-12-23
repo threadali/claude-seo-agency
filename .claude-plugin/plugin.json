@@ -1,12 +1,13 @@
 {
   "name": "seo-agency-autopilot",
-  "description": "Automate your SEO agency with Claude skills and agents for client intake, proposals, onboarding, delivery pipelines and client reporting.",
-  "version": "0.1.0",
+  "description": "Run your SEO agency with Claude skills and agents for client intake, pricing, proposals, scope of work, client onboarding, delivery plans, SOPs, client reports, quarterly reviews, client retention and offboarding. Install once and ask Claude Code in plain words.",
+  "version": "0.2.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "homepage": "https://github.com/threadali/seo-agency-autopilot-claude-skills",
   "repository": "https://github.com/threadali/seo-agency-autopilot-claude-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["seo agency", "agency automation", "claude skills", "client onboarding", "seo proposal", "seo pricing", "scope of work", "client reporting", "seo report", "sop", "agency operations", "client retention", "quarterly business review", "client offboarding", "meeting notes", "project management", "seo agent"]
 }

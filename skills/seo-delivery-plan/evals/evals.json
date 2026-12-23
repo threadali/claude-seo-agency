@@ -1,0 +1,21 @@
+{
+  "skill_name": "seo-delivery-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan next month for the Northfield Plumbing account. Scope: 4 articles a month, a monthly technical check with fixes sent to their developer, a Google Business Profile update each week, monthly report due on the 28th. Team: Sam writes (20 hours for this client), Lee is the SEO lead (12 hours). Client approves content within 3 working days but has been taking 8.",
+      "expected_output": "A month by week, a task board with one owner, due date, done test and approval on every task, hours by person against their limit, the slow approvals called out as a risk with chase dates, and an internal check before anything goes to the client.",
+      "assertions": [
+        "Breaks articles into smaller tasks such as brief, draft, check, approval and publish",
+        "Gives each task one named owner and a due date",
+        "Includes a done test or definition of done for tasks",
+        "Includes an internal quality check by someone other than the writer",
+        "Adds up hours for Sam and Lee against 20 and 12",
+        "Calls out the 8 day approval time as a risk and sends approval items early or sets chase dates",
+        "Places the report before or on the 28th",
+        "Shows work waiting on the client as its own status"
+      ],
+      "files": []
+    }
+  ]
+}

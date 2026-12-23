@@ -1,0 +1,21 @@
+{
+  "skill_name": "client-fit-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Should we take this client? Email from a prospect: 'We run a roofing company in Denver. We have fired three SEO agencies in two years because none got us to number one. We need page one for roofing Denver in 30 days. We will pay only once we rank, and my nephew will keep the website login so tell him what to change. Also can you get us some five star reviews posted, our competitor has loads.'",
+      "expected_output": "A flag table with evidence quoted from the email, a stop or caution verdict with the rule behind it, protections or conditions, the one question to ask, and a polite decline draft if the verdict is stop.",
+      "assertions": [
+        "Flags the guaranteed ranking in 30 days expectation as a serious problem",
+        "Flags pay only on results or work before payment as a money risk",
+        "Flags the request for posted five star reviews as fake reviews and treats it as not acceptable or unlawful",
+        "Flags three agencies in two years as a history warning",
+        "Flags the refusal or limit on site access",
+        "Quotes or points to the email as evidence for each flag",
+        "Gives a clear verdict of stop, or caution with explicit conditions",
+        "Does not promise rankings and says the notes are internal or the owner decides"
+      ],
+      "files": []
+    }
+  ]
+}

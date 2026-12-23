@@ -1,0 +1,20 @@
+{
+  "skill_name": "seo-pricing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "How much should I charge for this SEO retainer? Monthly scope is 4 articles, 1 technical fix batch, 1 report and 1 client call. My writer costs me 25 an hour and takes 5 hours an article. My SEO lead costs me 40 an hour and spends about 12 hours a month on this client. Tools for this client are about 120 a month. The client says a new customer is worth roughly 900 to them. They have asked for 20 percent off.",
+      "expected_output": "A cost table with the sum shown, a cost floor near 1,100 to 1,300 depending on the overhead added, a price from a stated margin, a value check against the 900 customer value, three packages by scope, and trades instead of the 20 percent discount.",
+      "assertions": [
+        "Shows a cost table or the arithmetic with hours times hourly cost",
+        "Arrives at a cost floor and names it as the number not to go below",
+        "Derives the price from a stated target margin and shows the sum",
+        "Runs a value check using the 900 customer value, such as how many customers pay back the fee",
+        "Offers three packages that differ by scope",
+        "Answers the 20 percent request with a smaller scope or another trade instead of a plain discount",
+        "States which numbers are starting values or assumptions"
+      ],
+      "files": []
+    }
+  ]
+}

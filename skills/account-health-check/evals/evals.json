@@ -1,0 +1,21 @@
+{
+  "skill_name": "account-health-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Which of my clients are at risk? 1) Harbor Physio, 2,800 a month, renewal 28 Feb. Bookings rising, owner on every call, pays on time. 2) Northfield Plumbing, 1,500 a month, renewal in 5 months. Leads flat for two months, Dana has moved our last two calls, October invoice paid 12 days late and November still unpaid. 3) Elm Street Dental, 2,200 a month, renewal in 8 months. Leads up, but their new marketing director joined last month and asked for a copy of the contract. I have no payment data for Elm Street.",
+      "expected_output": "A table of three accounts with five scores each and evidence, Northfield red on money, Elm Street amber or red on relationship with payment marked not known, Harbor green but flagged for renewal within 90 days, save plans led by a call, fee at risk and a next check date.",
+      "assertions": [
+        "Scores each account across results, relationship, engagement, money and scope or a close equivalent",
+        "Rates Northfield Plumbing as red or at risk and cites the late and unpaid invoices",
+        "Flags Elm Street Dental because of the new marketing director asking for the contract",
+        "Marks Elm Street payment data as not known and does not treat it as green",
+        "Notes Harbor Physio is healthy but its renewal is within about 90 days",
+        "Gives a save plan that starts with a call, not an email or a discount",
+        "States the fee at risk",
+        "Says the notes are internal or that the owner decides"
+      ],
+      "files": []
+    }
+  ]
+}

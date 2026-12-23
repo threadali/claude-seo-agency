@@ -1,0 +1,21 @@
+{
+  "skill_name": "agency-sop",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write an SOP my junior can follow for our monthly Google Business Profile check. How I do it today: I open each client's profile, check the hours and phone number against the website, look at new reviews and reply to them, check for any suggested edits Google made, post one update, and note anything odd in our tracker. Takes me about 15 minutes a client.",
+      "expected_output": "A one to two page procedure with purpose, trigger, owner and checker, inputs, numbered single action steps each with a check, decision rules such as what to do with a negative review, a done test, usual mistakes, time, version and a note that it is a draft until tested.",
+      "assertions": [
+        "States a trigger and an owner role",
+        "Writes numbered steps that each contain one action",
+        "Gives a check or expected result for the steps",
+        "Includes a rule or escalation for a judgement call such as a negative review",
+        "Includes a done test",
+        "Lists usual mistakes",
+        "Says the procedure is a draft until someone else has tested it",
+        "Does not include any credentials"
+      ],
+      "files": []
+    }
+  ]
+}

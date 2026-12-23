@@ -1,0 +1,21 @@
+{
+  "skill_name": "seo-proposal",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the SEO proposal for Harbor Physio, a three clinic physiotherapy group. From the brief: goal is 60 online bookings a month by September, now about 35. Findings from my first look: 14 service pages have no title tag set, the Google Business Profiles for two clinics have the wrong opening hours, and Search Console shows 2,100 impressions a month for 'sports physio near me' type searches at an average position of 11. Fit check said go. I have no prices yet.",
+      "expected_output": "A proposal in clear sections with the summary, the three findings with their sources, a phased plan with countable deliverables, what is needed from the client, three options with price blanks, risks, terms and one next step, plus a cover email and follow up dates.",
+      "assertions": [
+        "Quotes the goal of 60 online bookings a month by September",
+        "Uses the three supplied findings and says where each came from",
+        "Gives a plan by phase with countable deliverables",
+        "Presents three options and marks one as recommended",
+        "Leaves prices blank or clearly marks them as not set, and does not invent prices",
+        "Does not promise rankings, traffic or a guaranteed number of bookings",
+        "Lists what is needed from the client, such as access and approvals",
+        "Ends with one next step and says the proposal is a draft for approval"
+      ],
+      "files": []
+    }
+  ]
+}

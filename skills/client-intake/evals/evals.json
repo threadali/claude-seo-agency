@@ -1,0 +1,21 @@
+{
+  "skill_name": "client-intake",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "This came in through our contact form this morning: 'Hi, we are Brightside Dental, two clinics in Leeds. Our last SEO company did not do much. We want more new patient bookings from Google and want to start next month. What do you charge?' Their site is brightside-dental.example. Get me ready to reply.",
+      "expected_output": "An intake brief with source marks, the missing facts ranked, and ten or fewer questions led by a numeric goal, customer value, history with the last agency, budget and who decides.",
+      "assertions": [
+        "Restates the enquiry briefly before anything else",
+        "Marks facts as stated, seen or guessed, or otherwise separates what the prospect said from inference",
+        "Notes that there is no numeric goal yet and asks for a number and a date",
+        "Asks about what the previous SEO company did and what happened",
+        "Asks about budget range and who decides or signs",
+        "Asks ten questions or fewer",
+        "Does not invent traffic, revenue or ranking figures",
+        "Suggests a next step such as a fit check or discovery call"
+      ],
+      "files": []
+    }
+  ]
+}

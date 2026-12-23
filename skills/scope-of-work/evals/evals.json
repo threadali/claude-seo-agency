@@ -1,0 +1,20 @@
+{
+  "skill_name": "scope-of-work",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "The client keeps asking for extras. This week they want us to rewrite their pricing page and set up a Google Ads campaign 'since we are in there anyway'. Our retainer scope says: 4 blog articles a month, monthly technical health check with fixes handed to their developer, monthly report. Is this in scope and what do I say?",
+      "expected_output": "A clear answer that neither request is in scope with the scope lines quoted, a reply offering swap or add on for the pricing page, a separate note that paid ads is a different service, the request logged, and a suggestion to review the scope if extras keep coming.",
+      "assertions": [
+        "Says the pricing page rewrite is not covered and refers to the scope lines",
+        "Says the Google Ads setup is outside the scope",
+        "Offers two ways forward, a swap for something of similar size or an add on at a stated price",
+        "Provides a ready reply to send to the client",
+        "Says work should not start until the client chooses in writing",
+        "Suggests logging the request or reviewing the scope if extras continue",
+        "Keeps a helpful tone and does not refuse the client outright"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "skill_name": "quarterly-business-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Prepare the QBR for Harbor Physio. Engagement started 1 September 2026, 6 month term ends 28 February 2027, fee 2,800 a month. Goal 60 online bookings a month by September 2027. Baseline 35. September 36, October 38, November 41. What worked: clinic pages rewritten, GBP fixes. What did not: we shipped 10 of 12 articles because approvals were late twice. The owner mentioned on a call that they are opening a fourth clinic in March.",
+      "expected_output": "A pre read and a 45 minute agenda that opens with the client's business and the fourth clinic, results against goal with the trend, wins with evidence, the missed articles owned, a next quarter plan of at most three priorities, decisions needed, the renewal date surfaced, and options marked as suggestions.",
+      "assertions": [
+        "Opens with or includes questions about the client's business, including the fourth clinic",
+        "Shows results against the goal with baseline 35 and November 41",
+        "Names the 10 of 12 articles miss and the reason plainly",
+        "Gives a next quarter plan with three priorities or fewer",
+        "Surfaces the 28 February 2027 term end or renewal",
+        "Presents any expansion, such as the fourth clinic, as an option with evidence and not as a hard sell",
+        "Includes a timed agenda and a pre read",
+        "Does not promise rankings or a guaranteed number of bookings"
+      ],
+      "files": []
+    }
+  ]
+}

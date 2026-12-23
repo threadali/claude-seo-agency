@@ -1,0 +1,21 @@
+{
+  "skill_name": "client-offboarding",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Northfield Plumbing emailed today to cancel. Contract has 30 days notice. We hold admin on their WordPress, manager on their Google Business Profile, full user on Search Console, and we created their GA4 property under our agency account. Two articles are in draft. They still owe us the November invoice. They are moving to an in house hire. What do I do?",
+      "expected_output": "A same day reply draft, the last day of service worked out from 30 days notice, final deliverables including the two drafts, a handover pack, an access table that transfers GA4 ownership before removal, client data handed over regardless of the unpaid invoice which is chased separately, exit questions and a win back note.",
+      "assertions": [
+        "Provides a reply to send the same day that confirms dates without arguing",
+        "States the last day of service based on 30 days notice",
+        "Says what happens to the two draft articles",
+        "Flags that the GA4 property under the agency account must be transferred to the client before the agency removes itself",
+        "Lists the WordPress, Google Business Profile and Search Console access to remove after the last day with confirmation",
+        "Says the client's accounts and data are handed over even though the invoice is unpaid, and the invoice is chased separately",
+        "Includes a handover pack for the in house hire",
+        "Includes exit questions or an exit call request"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "skill_name": "client-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the monthly client report for Harbor Physio for November 2026. Goal: 60 online bookings a month by September, baseline 35. Numbers: bookings from organic 41 (October 38). Search Console clicks 3,480 (October 3,310), impressions 96,000 (October 81,000). Of the clicks, 1,900 are brand searches (October 1,700). Scope is 4 articles, 1 technical batch, GBP updates weekly. We shipped 3 articles because the client approved the fourth late, the technical batch, and all GBP updates. I do not have rank tracker data this month.",
+      "expected_output": "A report leading with bookings 41 against the goal of 60 and baseline 35, a KPI table with both absolute and percent change, brand and non brand split, delivered against scope showing 3 of 4 with the reason, impressions rising faster than clicks explained, next month priorities, needed from the client, rankings marked not checked, and a short cover email.",
+      "assertions": [
+        "Leads with the bookings number against the goal and the baseline",
+        "Shows a table with this period, last period and change",
+        "Separates brand clicks from non brand clicks and does not claim brand growth as SEO growth",
+        "Shows delivered against scope with 3 of 4 articles and the late approval as the reason",
+        "Comments on impressions rising faster than clicks",
+        "Marks rank tracker data as not checked or not available and does not invent rankings",
+        "Lists next month priorities and what is needed from the client",
+        "Includes a short cover email"
+      ],
+      "files": []
+    }
+  ]
+}

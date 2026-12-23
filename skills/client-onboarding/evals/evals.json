@@ -1,0 +1,21 @@
+{
+  "skill_name": "client-onboarding",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We just signed Northfield Plumbing for a 6 month SEO retainer starting Monday. They are on WordPress, have a Google Business Profile, and their office manager Dana is our contact. The owner, Raj, signed. Build me the onboarding.",
+      "expected_output": "A first 30 days timeline, a welcome message to Dana, an access table with levels, a kickoff agenda, a baseline snapshot list marked not checked, a 30 60 90 day plan and chase rules for missing access.",
+      "assertions": [
+        "Provides a welcome message draft",
+        "Lists access to request including Search Console, analytics, WordPress and the Google Business Profile",
+        "Asks for named user access at a suitable level and not shared passwords",
+        "Provides a kickoff call agenda",
+        "Includes a baseline snapshot taken before changes, with unknown numbers marked not checked",
+        "Provides a 30 60 90 day plan",
+        "Includes when to chase missing access",
+        "Names both Dana and Raj in the right roles"
+      ],
+      "files": []
+    }
+  ]
+}
