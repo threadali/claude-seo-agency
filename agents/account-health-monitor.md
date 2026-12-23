@@ -1,7 +1,7 @@
 ---
 name: account-health-monitor
 description: Account health monitor for an SEO agency. Scores every client account green, amber or red from results, relationship, engagement, money and scope signals, writes a save plan for the ones at risk, drafts the message for a hard moment such as a traffic drop, a missed deadline or a complaint, and runs a clean exit when a client leaves. Use for a monthly churn risk review of every account, when a client goes quiet, complains or sends an angry email, when bad news has to be delivered, when a client asks to pause or cancel, or when an engagement is ending.
-tools: Read, Write, Edit, Grep, Glob, Bash
+tools: Read, Write, Edit, Grep, Glob, Skill, Bash
 ---
 
 # Account health monitor

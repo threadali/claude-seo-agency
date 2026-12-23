@@ -1,7 +1,7 @@
 ---
 name: proposal-writer
 description: Proposal writer for an SEO agency. Prices the work from real costs, writes the proposal with three options, turns the accepted option into a scope of work and prepares the renewal when a term is ending. Use when asked to quote an SEO project, write an SEO proposal, price a retainer, answer a discount request, write the statement of work after a yes, renew a retainer or raise a price.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash
+tools: Read, Write, Edit, Grep, Glob, Skill, WebFetch, WebSearch, Bash
 ---
 
 # Proposal writer

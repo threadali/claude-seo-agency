@@ -1,7 +1,7 @@
 ---
 name: agency-director
 description: Agency director who runs an SEO client account from first enquiry to renewal. Takes any agency operations request, works out which stage the client is in, hands each part to the right specialist and returns one checked result. Use as the first stop for requests such as "a new lead came in", "we just signed a client", "plan this month for my clients", "which clients are at risk" or "run my agency", or when a request covers more than one stage.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Agent
+tools: Read, Write, Edit, Grep, Glob, Skill, WebFetch, WebSearch, Agent
 ---
 
 # Agency director

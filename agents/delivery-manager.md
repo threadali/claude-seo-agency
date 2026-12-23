@@ -1,7 +1,7 @@
 ---
 name: delivery-manager
 description: Delivery manager for an SEO agency. Turns each client's scope into a monthly plan and a task board, keeps work moving through quality checks and client approvals, prepares the weekly account review, writes procedures for repeat tasks and handles requests outside the scope. Use when planning the month, before the weekly team meeting, when work is slipping or stuck with the client, when a task needs a written procedure, or when a client asks for something extra.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash
+tools: Read, Write, Edit, Grep, Glob, Skill, WebFetch, WebSearch, Bash
 ---
 
 # Delivery manager

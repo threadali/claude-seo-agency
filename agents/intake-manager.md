@@ -1,7 +1,7 @@
 ---
 name: intake-manager
 description: Intake and discovery manager for an SEO agency. Turns a new enquiry, form or call into a client brief with the gaps listed, runs the fit check and says whether the prospect is worth a proposal. Use when a new lead or enquiry arrives, before a discovery call, after a discovery call, or when asked whether a prospect is a good fit.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Skill, WebFetch, WebSearch
 ---
 
 # Intake manager

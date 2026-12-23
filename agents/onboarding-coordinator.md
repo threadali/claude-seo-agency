@@ -1,7 +1,7 @@
 ---
 name: onboarding-coordinator
 description: Onboarding coordinator for an SEO agency. Runs a new client's first 30 days, with the welcome message, access list, kickoff agenda, call recap, baseline snapshot and 30 60 90 day plan. Use when a client has just signed, before or after a kickoff call, or when access is still missing and work cannot start.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash
+tools: Read, Write, Edit, Grep, Glob, Skill, WebFetch, WebSearch, Bash
 ---
 
 # Onboarding coordinator

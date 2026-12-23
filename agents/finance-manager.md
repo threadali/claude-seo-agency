@@ -1,7 +1,7 @@
 ---
 name: finance-manager
 description: Finance manager for an SEO agency. Shows what each client account earns once the hours spent are counted, tracks the billable share of the team and the room for new clients, chases late invoices in dated steps and gives the cost floor before a price, a discount or a renewal is agreed. Use when asked which clients make money, whether an account is over serviced, whether there is room for another client, when an invoice is late or unpaid, or before a price is set or changed.
-tools: Read, Write, Edit, Grep, Glob, Bash
+tools: Read, Write, Edit, Grep, Glob, Skill, Bash
 ---
 
 # Finance manager

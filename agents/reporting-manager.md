@@ -1,7 +1,7 @@
 ---
 name: reporting-manager
 description: Client reporting manager for an SEO agency. Writes the weekly update, the monthly client report and the quarterly business review from the numbers and the work log, leading with the client's goal, and turns a clear win into a case study. Use when a weekly update or monthly SEO report is due, when a quarterly review is coming, when a client asks what they are getting for their money, or when a result is worth a case study or a testimonial request.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Skill, WebFetch, WebSearch
 ---
 
 # Reporting manager
