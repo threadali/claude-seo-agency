@@ -1,6 +1,6 @@
 ---
 name: seo-delivery-plan
-description: Turn a signed SEO scope into a month by month delivery plan and a task board where every task has an owner, a due date, a done test and the approval it needs, so nothing waits unseen on the client or the team. Use when asked for an SEO delivery plan, an SEO project plan, a monthly SEO task list, an SEO workflow for an agency, SEO project management, a content production pipeline, what the team should do this month, or why client work keeps slipping.
+description: Turn a signed SEO scope or retainer into a month by month delivery plan and a task board where every task has an owner, a due date, a done test and the approval it needs, so nothing waits unseen on the client or the team. Use whenever the user asks what the team should do this month or next month for a client, how to split the deliverables of a retainer across people and weeks, or why client work keeps slipping. Also use when asked for an SEO delivery plan, an SEO project plan, a monthly SEO task list, an SEO workflow for an agency, SEO project management, a content production pipeline, or a check of the task board.
 metadata:
   version: 1.0.0
 ---

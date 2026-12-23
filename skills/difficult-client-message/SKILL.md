@@ -1,6 +1,6 @@
 ---
 name: difficult-client-message
-description: Write the message and the call plan for a hard moment with a client, such as a ranking or traffic drop, a missed deadline, a mistake on your side, a complaint, an angry email or a request you have to refuse, with the facts first, what you own, what happens next and no promise you cannot keep. Use when asked how to tell a client that rankings dropped, how to explain a traffic drop, how to reply to an angry client, a client complaint response, how to apologise to a client, how to deliver bad news, how to say no to a client or turn down a client request politely, or what to say after a missed deadline.
+description: Write the message and the call plan for a hard moment with a client, such as a ranking or traffic drop, a missed deadline, a mistake on your side, a complaint, an angry email or a request you have to refuse, with the facts first, what you own, what happens next and no promise you cannot keep. Use whenever there is bad news to give a client or a tense message to answer, including when traffic, rankings or leads fell and the client has not noticed yet. Also use when asked how to tell a client that rankings dropped, how to explain a traffic drop, how to reply to an angry client, a client complaint response, how to apologise to a client, how to say no to a client or turn down a client request politely, or what to say after a missed deadline.
 metadata:
   version: 1.0.0
 ---

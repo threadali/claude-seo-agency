@@ -1,6 +1,6 @@
 ---
 name: client-call-notes
-description: Turn a client call transcript, voice memo, chat or email thread into notes and an action list the team can act on without replaying the call, with every item traced to where it was said, proposals kept apart from decisions and relative dates turned into calendar dates. Use when asked for meeting notes, call notes, a call summary, action items from this transcript, minutes of a client meeting, what did the client agree to, to summarise this kickoff, or for a recap email after a call.
+description: Turn a client call transcript, voice memo, chat or email thread into notes and an action list the team can act on without replaying the call, with every item traced to where it was said, proposals kept apart from decisions and relative dates turned into calendar dates. Use whenever a transcript, the text of a call or a long email thread is pasted and the user asks what was agreed, who does what, what the client said or for a summary, even for a short call. Also use when asked for meeting notes, call notes, action items from a meeting or transcript, minutes of a client meeting, to summarise a kickoff call, or for a recap email after a call.
 metadata:
   version: 1.0.0
 ---

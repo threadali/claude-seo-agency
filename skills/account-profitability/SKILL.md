@@ -1,6 +1,6 @@
 ---
 name: account-profitability
-description: Show which client accounts make money and which are over serviced, from the fee, the hours sold and the hours your team really spent, with the margin and the effective hourly rate of each account, the billable share of each person and a fix for every account below target. Use when asked about agency profitability, profit by client, which clients are losing money, over servicing, the utilization rate or billable hours of the team, the effective hourly rate, agency capacity planning, or whether there is room to take on another client.
+description: Show which client accounts make money and which are over serviced, from the fee, the hours sold and the hours your team really spent, with the margin and the effective hourly rate of each account, the billable share of each person and a fix for every account below target. Use whenever the user wonders whether a client or the agency is making money, feels busy but not profitable, sets fees against hours spent, or asks which client is worth keeping. Also use when asked about agency profitability, profit by client, which clients are losing money, over servicing, the utilization rate or billable hours of the team, the effective hourly rate, agency capacity planning, or whether there is room to take on another client.
 metadata:
   version: 1.0.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: client-intake
-description: Turn a new SEO enquiry into a complete client intake brief with the goal as a number and a date, the current numbers, history, budget range, decision makers and the access you will need, plus the shortest list of questions that fills the gaps. Use when asked for a client intake form, an SEO client questionnaire, discovery call questions, an SEO discovery brief, to prepare for a discovery call, or when a new lead, enquiry email or contact form arrives and you need to know what to ask before quoting.
+description: Turn a new SEO enquiry into a client intake brief with the goal as a number and a date, the current numbers, history, budget range, decision makers and the access you will need, plus the shortest list of questions that fills the gaps. Use whenever a new lead, enquiry email, contact form message or referral arrives and the user wants to reply, get ready to reply, quote or book a call, even if they only ask what to say back. Also use when asked for a client intake form, an SEO client questionnaire, discovery call questions, an SEO discovery brief, or what to know before quoting a prospect.
 metadata:
   version: 1.0.0
 ---

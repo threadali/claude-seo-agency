@@ -1,6 +1,6 @@
 ---
 name: seo-case-study
-description: Turn a client result into an SEO case study with the starting point, the work done and before and after numbers that each carry a source, and draft the permission request, the testimonial request and the referral ask that go with it. Use when asked to write a case study, for an SEO case study template, a client success story, how to ask a client for a testimonial, a testimonial request email, how to ask a client for a review of the agency, how to ask a client for a referral, or for proof to put in a proposal.
+description: Turn a client result into an SEO case study with the starting point, the work done and before and after numbers that each carry a source, and draft the permission request, the testimonial request and the referral ask that go with it. Use whenever the user wants to show a client's results on their website, in a pitch or in a proposal, use a win to get new clients, or get a quote, a testimonial or a referral from a happy client. Also use when asked to write a case study, for an SEO case study template, a client success story, how to ask a client for a testimonial, a testimonial request email, or how to ask a client for a referral.
 metadata:
   version: 1.0.0
 ---

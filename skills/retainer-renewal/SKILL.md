@@ -1,6 +1,6 @@
 ---
 name: retainer-renewal
-description: Prepare the renewal of an SEO retainer with an existing client, with a recap of results against the goal, the plan for the next term, a new price with its reason, the dates for giving notice of it and a reply for each kind of pushback. Use when asked for a renewal proposal, a contract renewal email, how to renew an SEO retainer, how to raise prices on existing clients, a price increase letter, a rate increase email, a retainer that is up for renewal next month, or how to answer a client who wants a lower price at renewal.
+description: Prepare the renewal of an SEO retainer with an existing client, with a recap of results against the goal, the plan for the next term, a new price with its reason, the dates for giving notice of it and a reply for each kind of pushback. Use whenever a current client's contract or retainer is running out or up for renewal next month, or the user wants to put the fee up, raise prices on existing clients or change the scope for the next term. Also use when asked for a renewal proposal, a contract renewal email, how to renew an SEO retainer, a price increase letter, a rate increase email, or how to answer a client who wants a lower price at renewal.
 metadata:
   version: 1.0.0
 ---
