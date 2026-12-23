@@ -103,9 +103,19 @@ def check_skills():
             fail(f"skills/{folder.name}: description does not say when to use the skill")
         if re.search(r"[:;\u2014\u2013]| - ", desc):
             fail(f"skills/{folder.name}: description has punctuation to reword")
-        for ref in re.findall(r"`(references/[^`]+)`", body):
+        for ref in set(re.findall(r"\b((?:references|scripts|assets)/[\w./-]+\.\w+)", body)):
             if not (folder / ref).exists():
                 fail(f"skills/{folder.name}: missing file {ref}")
+        for sub in ("references", "scripts", "assets"):
+            if (folder / sub).exists():
+                for extra in sorted((folder / sub).iterdir()):
+                    if extra.is_file() and f"{sub}/{extra.name}" not in body:
+                        fail(f"skills/{folder.name}: {sub}/{extra.name} is never mentioned in SKILL.md")
+        for script in sorted(folder.glob("scripts/*.py")):
+            try:
+                compile(read(script), str(script), "exec")
+            except SyntaxError as err:
+                fail(f"skills/{folder.name}: {script.name} does not compile ({err.msg}, line {err.lineno})")
         evals = folder / "evals" / "evals.json"
         if evals.exists():
             data = json.loads(read(evals))
@@ -113,6 +123,15 @@ def check_skills():
                 fail(f"skills/{folder.name}: evals.json does not name this skill or has no cases")
         else:
             fail(f"skills/{folder.name}: no evals/evals.json")
+        triggers = folder / "evals" / "triggers.json"
+        if triggers.exists():
+            data = json.loads(read(triggers))
+            if data.get("skill_name") != folder.name:
+                fail(f"skills/{folder.name}: triggers.json does not name this skill")
+            if len(data.get("should_trigger", [])) < 5 or len(data.get("should_not_trigger", [])) < 3:
+                fail(f"skills/{folder.name}: triggers.json needs five phrases that should load it and three that should not")
+        else:
+            fail(f"skills/{folder.name}: no evals/triggers.json")
         names.append(folder.name)
     return names
 
@@ -224,6 +243,12 @@ def check_readme(plugins, skills, agents):
     for name in skills + agents:
         if f"`{name}`" not in readme:
             fail(f"README.md: {name} is not in the README")
+    for count, word in ((len(skills), "skills"), (len(agents), "agents")):
+        if f"{count} {word}" not in readme:
+            fail(f"README.md: does not say {count} {word}")
+        for other in re.findall(rf"\b(\d+) {word}\b", readme):
+            if int(other) != count:
+                fail(f"README.md: says {other} {word}, the repo has {count}")
 
 
 def main():
@@ -235,6 +260,12 @@ def main():
     check_copy()
     check_private()
     check_readme(plugins, skills, agents)
+    for name in ("plugin.json", "marketplace.json"):
+        text = read(ROOT / ".claude-plugin" / name)
+        for count, word in ((len(skills), "skills"), (len(agents), "agents")):
+            for other in re.findall(rf"\b(\d+) {word}\b", text):
+                if int(other) != count:
+                    fail(f"{name}: says {other} {word}, the repo has {count}")
     print(f"plugins in marketplace {len(plugins)}, skills {len(skills)}, agents {len(agents)}")
     if errors:
         print(f"FAILED with {len(errors)} problem(s)")
