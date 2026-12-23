@@ -9,7 +9,7 @@ metadata:
 
 A proposal is only as good as the brief under it. Intake turns a loose enquiry into one page of facts, each marked with where it came from, and a short list of questions for what is still missing.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The enquiry as it arrived, whether a form, an email, a chat or call notes.

@@ -9,7 +9,7 @@ metadata:
 
 The cheapest time to lose a bad client is before the proposal. This check reads the enquiry, the brief and anything public, and says go, caution or stop with the reason for each flag.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The enquiry and the intake brief if one exists. The `client-intake` skill writes it.

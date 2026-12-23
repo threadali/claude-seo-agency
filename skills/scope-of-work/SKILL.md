@@ -9,7 +9,7 @@ metadata:
 
 Most client disputes are scope disputes. A scope that counts things, names who does what and says how changes are handled removes most of them before they start.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The accepted proposal option or the notes on what was agreed. The `seo-proposal` skill writes the proposal.

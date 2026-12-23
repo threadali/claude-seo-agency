@@ -9,7 +9,7 @@ metadata:
 
 A late payment is a cash problem and a warning sign at once. A calm sequence with dates gets most invoices paid without a fight and shows early which accounts are heading for trouble.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The invoice list with client, invoice number, amount, due date and paid date.

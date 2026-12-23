@@ -9,7 +9,7 @@ metadata:
 
 A proposal is the client's own problem played back with proof, followed by a plan they can say yes to. It sells the work, the timeline and the reporting. It never sells a ranking.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The intake brief. The `client-intake` skill writes it.

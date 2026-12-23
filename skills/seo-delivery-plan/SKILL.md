@@ -9,7 +9,7 @@ metadata:
 
 Clients leave agencies that miss dates more often than agencies that miss rankings. A delivery plan turns the scope into tasks small enough to finish, puts a name and a date on each and shows what is waiting on whom.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The scope of work with its deliverables and rhythms. The `scope-of-work` skill writes it.

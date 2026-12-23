@@ -9,7 +9,7 @@ metadata:
 
 Clients forgive bad news far more easily than late news. The message that keeps a client is short, reaches them before they find out themselves, and says what happened, what you own and what happens next.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - What happened, with dates, numbers and where each number came from.

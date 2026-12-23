@@ -9,7 +9,7 @@ metadata:
 
 The first 30 days decide whether a client stays. Onboarding gets access sorted, sets how you will work together, records where things stand before you touch anything and delivers one visible win early.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The signed scope. The `scope-of-work` skill writes it.

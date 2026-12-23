@@ -9,7 +9,7 @@ metadata:
 
 Price from two sides. Your cost sets the floor. The value to the client sets the ceiling. A good price sits between them, and you know the number you walk away at before the call starts.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The deliverables for a normal month or for the project. The `scope-of-work` skill lists them.

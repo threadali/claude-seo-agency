@@ -9,7 +9,7 @@ metadata:
 
 Clients rarely leave without warning. The signs show up weeks ahead in how they reply, pay and ask. This check reads those signs across every account, on a fixed rhythm, so you act while there is still time.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 For each client, as much of this as you have.

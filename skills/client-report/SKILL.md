@@ -9,7 +9,7 @@ metadata:
 
 A client report answers four questions in this order. Are we getting closer to the goal? What did you do for the money? What happens next? What do you need from me? Everything else is an appendix.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The goal and the baseline from onboarding. The `client-onboarding` skill records them.

@@ -26,7 +26,7 @@ REPO_OF = {
     "ship-it-webdev": "claude-web-dev",
     "fast-lane-performance": "claude-page-speed",
     "locked-down-security": "claude-website-security",
-    "rankarrow": "claude-marketing-skills",
+    "360-marketing": "claude-marketing-skills",
 }
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,7 +34,7 @@ NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 errors = []
 # The hub and the other sets this README must link to.
 SIBLINGS = [
-    "rankarrow", "page-one-seo", "answerable-aeo", "click-magnet-ads", "converted-cro",
+    "360-marketing", "page-one-seo", "answerable-aeo", "click-magnet-ads", "converted-cro",
     "human-touch-copywriting", "inbox-ready-email", "feed-worthy-social", "scroll-stopper-video",
     "press-worthy-pr", "measured-analytics", "pipeline-full-sales", "ship-it-webdev",
     "pixel-perfect-design", "fast-lane-performance", "locked-down-security",

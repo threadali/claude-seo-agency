@@ -9,7 +9,7 @@ metadata:
 
 How you end an engagement decides whether the client refers you, comes back or warns others off. A clean exit hands over everything they own, closes every access and leaves a record anyone could pick up.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The contract or scope with the notice period and what is owed at the end.

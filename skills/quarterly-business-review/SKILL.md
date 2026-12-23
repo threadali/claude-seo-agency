@@ -9,7 +9,7 @@ metadata:
 
 A monthly report looks back one month. A quarterly review asks whether the plan is still the right plan. It is the one meeting where the client's leadership looks at SEO, so it speaks about their business first and search second.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The goal, the baseline and the last three monthly reports. The `client-report` skill writes them.

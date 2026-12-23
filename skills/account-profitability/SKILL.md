@@ -9,7 +9,7 @@ metadata:
 
 A retainer that made sense on the day it was sold can lose money six months later, one extra call and one free favour at a time. This check sets each fee against the hours the team really spent and says what to do about every account below target.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - A list of client accounts with the fee for the period, the hours the price was built on and the direct costs. The `seo-pricing` skill gives the hours.

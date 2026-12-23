@@ -9,7 +9,7 @@ metadata:
 
 Proof wins more clients than promises. A case study is one client's result told with numbers anyone could check, and it exists only because someone asked the client at the right moment.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The goal and the baseline from onboarding. The `client-onboarding` skill records them.

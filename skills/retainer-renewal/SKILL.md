@@ -9,7 +9,7 @@ metadata:
 
 A renewal that arrives as a surprise invoice gets questioned. One that starts 90 days ahead, with results, a plan and a price that is explained, mostly gets signed.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The contract end date, the notice period and what the contract says about price changes.

@@ -9,7 +9,7 @@ metadata:
 
 An agency grows when work stops living in one person's head. A good procedure is short, starts from a clear trigger, and has a check on every step so the person doing it knows they are on track.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - How the task is done today, as notes, a recording transcript, a past example or a walk through in chat.

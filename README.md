@@ -34,10 +34,10 @@ In Claude Code run
 
 Then just ask. "A new lead came in, get me ready to reply", "Write the SEO proposal for this client" or "Which of my clients are losing money". Claude picks the right skill by itself.
 
-Already use the [Rank Arrow marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
+Already use the [360 Marketing marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
 
 ```
-/plugin install seo-agency-autopilot@rankarrow
+/plugin install seo-agency-autopilot@360-marketing
 ```
 
 Prefer plain files? Copy the skills and agents into your Claude folder instead. This works in macOS, Linux and Git Bash on Windows.
@@ -264,13 +264,13 @@ The skills are plain Markdown in the open Agent Skills format, so any tool that 
 
 Yes. Everything here is under the MIT licence. You only need your own Claude plan.
 
-## More Claude skills from Rank Arrow
+## More Claude skills like these
 
 Each set does one kind of work. Install only what you need, or add the hub and pick from there.
 
 | Set | What it does for you |
 |---|---|
-| [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills) | The hub. One marketplace for every set, a skill finder, a marketing audit and a 90 day plan |
+| [360 Marketing · Claude Skills](https://github.com/threadali/claude-marketing-skills) | The hub. One marketplace for every set, a skill finder, a marketing audit and a 90 day plan |
 | [Page One · Claude SEO Skills](https://github.com/threadali/claude-seo-skills) | Technical audits, keyword research, topical maps, content briefs, schema, local SEO and reporting |
 | [Answerable · Claude AEO Skills](https://github.com/threadali/claude-aeo) | Answer engine optimization so ChatGPT, Perplexity and Google AI name your brand |
 | [Click Magnet · Claude Ads Skills](https://github.com/threadali/claude-ads-skills) | Google Ads and Meta Ads audits, campaign structure, ad copy and tracking |
@@ -302,6 +302,6 @@ python scripts/check_triggers.py
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)

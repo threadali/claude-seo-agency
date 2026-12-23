@@ -9,7 +9,7 @@ metadata:
 
 The team acts on these notes without opening the recording. So every item must point to a place in the source, and nothing may appear that the source does not say. A maybe written up as a promise reaches the client as your mistake.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The source, which is a transcript, a memo, a chat export or an email thread. If you only have a recording, get a transcript first. Do not work from someone's summary.

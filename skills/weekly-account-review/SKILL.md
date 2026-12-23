@@ -9,7 +9,7 @@ metadata:
 
 Most agency problems can be seen a week before they hurt. Thirty minutes on the same day every week, going through the accounts by exception, is enough to catch them while they are still small.
 
-**Source.** Built from the agency method of Ali Sheikh at [Rank Arrow](https://rankarrow.com).
+**Source.** Built from the agency method of [Ali Sheikh](https://rankarrow.com).
 
 ## What you need
 - The task board for every client. The `seo-delivery-plan` skill keeps it and its script lists late work and chase dates.
